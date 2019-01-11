@@ -5,14 +5,23 @@
 [link](https://www.google.com)
 
 ![cat-image](https://www.clipartmax.com/png/middle/59-597568_cartoon-cat-image-15-buy-clip-art-cat-caricature.png)
+![some-gif](https://i.gifer.com/Dmye.gif)
 
-Normal text
+Normal text\
+Normal line-2
 
 **Bold**
 
 _Italic_
 
-`code i guess`
+```
+code Block line-1
+code Block line-2
+```
+```python
+a = 2
+print(a)
+```
 
 UnorderedList
 * list-1

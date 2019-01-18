@@ -26,7 +26,7 @@ code Block line-2
 ```
 ```python
 a = 2
-print(a)
+print a
 ```
 
 UnorderedList
